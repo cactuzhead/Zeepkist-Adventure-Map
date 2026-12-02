@@ -1788,7 +1788,9 @@
         "accent": "white",
         "level": "EZ01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1688"
+        }
     },
 
     
@@ -2146,7 +2148,9 @@
         "accent": "black",
         "level": "EZ03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1717"
+        }
     },
 
 
@@ -2524,7 +2528,9 @@
         "accent": "",
         "level": "EZ05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1782"
+        }
     },
 
 
@@ -2700,7 +2706,9 @@
         "accent": "",
         "level": "EZ06",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1819"
+        }
     },
 
 
@@ -3029,7 +3037,9 @@
         "accent": "",
         "level": "A01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=7"
+        }
     },
 
 
@@ -3173,7 +3183,9 @@
         "accent": "",
         "level": "A02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=30"
+        }
     },
 
 
@@ -3487,7 +3499,9 @@
         "accent": "",
         "level": "A03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=67"
+        }
     },
 
     {
@@ -3598,7 +3612,9 @@
         "accent": "",
         "level": "A04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=109"
+        }
     },
 
 
@@ -3726,7 +3742,9 @@
         "accent": "",
         "level": "A05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=136"
+        }
     },
 
 
@@ -3922,7 +3940,9 @@
         "accent": "",
         "level": "A06",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=155"
+        }
     },
 
 
@@ -4050,7 +4070,9 @@
         "accent": "",
         "level": "A07",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=176"
+        }
     },
 
 
@@ -4390,7 +4412,9 @@
         "accent": "",
         "level": "A10",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=216"
+        }
     },
 
 
@@ -4518,7 +4542,9 @@
         "accent": "white",
         "level": "A11",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=235"
+        }
     },
 
 
@@ -4662,7 +4688,9 @@
         "accent": "",
         "level": "A12",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=269"
+        }
     },
 
 
@@ -4920,7 +4948,9 @@
         "accent": "",
         "level": "A14",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=291"
+        }
     },
 
 
@@ -6772,7 +6802,9 @@
         "accent": "",
         "level": "D02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1022"
+        }
     },
 
 
@@ -6900,7 +6932,9 @@
         "accent": "black",
         "level": "D03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1151"
+        }
     },
     {
         "id": "D03_6_092155023",
@@ -6914,7 +6948,9 @@
         "accent": "",
         "level": "D03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1096"
+        }
     },
 
 
@@ -7328,7 +7364,9 @@
         "accent": "red",
         "level": "D05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1209"
+        }
     },
     {
         "id": "D05_6_09220958",
@@ -7342,7 +7380,9 @@
         "accent": "white",
         "level": "D05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1226"
+        }
     },
     {
         "id": "D05_7_09220958",
@@ -7356,7 +7396,9 @@
         "accent": "",
         "level": "D05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1250"
+        }
     },
     {
         "id": "D05_8_09220958",
@@ -7370,7 +7412,9 @@
         "accent": "",
         "level": "D05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1284"
+        }
     },
     {
         "id": "D05_9_09220958",
@@ -7384,7 +7428,9 @@
         "accent": "white",
         "level": "D05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1332"
+        }
     },
 
 
@@ -7496,7 +7542,9 @@
         "accent": "",
         "level": "D06",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1388"
+        }
     },
 
 
@@ -7690,7 +7738,9 @@
         "accent": "",
         "level": "D07",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1432"
+        }
     },
     {
         "id": "D07_6_10193524",
@@ -7704,7 +7754,9 @@
         "accent": "",
         "level": "D07",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1473"
+        }
     },
     {
         "id": "D07_7_10193524",
@@ -7718,7 +7770,9 @@
         "accent": "white",
         "level": "D07",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1515"
+        }
     },
 
 
@@ -7978,7 +8032,9 @@
         "accent": "",
         "level": "D08",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1559"
+        }
     },
 
 
@@ -8568,7 +8624,9 @@
         "accent": "white",
         "level": "D11",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1654"
+        }
     },
 
 
@@ -9388,7 +9446,9 @@
         "accent": "white",
         "level": "F01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1848"
+        }
     },
     {
         "id": "F01_15_05174634",
@@ -9402,7 +9462,9 @@
         "accent": "black",
         "level": "F01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=1932"
+        }
     },
 
 
@@ -9896,7 +9958,9 @@
         "accent": "pink",
         "level": "F03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2031"
+        }
     },
 
 
@@ -10040,7 +10104,9 @@
         "accent": "",
         "level": "F04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2046"
+        }
     },
 
 
@@ -10200,7 +10266,9 @@
         "accent": "",
         "level": "F05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2062"
+        }
     },
 
 
@@ -10770,7 +10838,9 @@
         "accent": "",
         "level": "G03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2265"
+        }
     },
 
 
@@ -10882,7 +10952,9 @@
         "accent": "",
         "level": "G04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2346"
+        }
     },
     {
         "id": "G04_6_05202515",
@@ -10896,7 +10968,9 @@
         "accent": "",
         "level": "G04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2312"
+        }
     },
     {
         "id": "G04_7_05202515",
@@ -10910,7 +10984,9 @@
         "accent": "black",
         "level": "G04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2381"
+        }
     },
     {
         "id": "G04_8_05202515",
@@ -10924,7 +11000,9 @@
         "accent": "black",
         "level": "G04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2422"
+        }
     },
 
 
@@ -11121,7 +11199,9 @@
         "accent": "white",
         "level": "G05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2480"
+        }
     },
 
 
@@ -11505,7 +11585,9 @@
         "accent": "silver",
         "level": "G06",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2499"
+        }
     },
 
 
@@ -11617,7 +11699,9 @@
         "accent": "white",
         "level": "G07",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2529"
+        }
     },
     {
         "id": "G07_6_06201656",
@@ -11631,7 +11715,9 @@
         "accent": "",
         "level": "G07",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2554"
+        }
     },
 
 
@@ -11878,7 +11964,9 @@
         "accent": "brown",
         "level": "G08",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2596"
+        }
     },
     {
         "id": "G08_7_06202455",
@@ -11892,7 +11980,9 @@
         "accent": "",
         "level": "G08",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2617"
+        }
     },
     {
         "id": "G08_8_06202455",
@@ -11906,7 +11996,9 @@
         "accent": "",
         "level": "G08",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2642"
+        }
     },
 
 
@@ -12200,7 +12292,9 @@
         "accent": "",
         "level": "G09",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2711"
+        }
     },
     {
         "id": "G09_9_06204654",
@@ -12214,7 +12308,9 @@
         "accent": "black",
         "level": "G09",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2675"
+        }
     },
 
 
@@ -12458,7 +12554,9 @@
         "accent": "",
         "level": "Y01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=4256"
+        }
     },
     {
         "id": "Y01_8_06213239",
@@ -12472,7 +12570,9 @@
         "accent": "",
         "level": "Y01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=4290"
+        }
     },
 
 
@@ -12584,7 +12684,9 @@
         "accent": "",
         "level": "Y02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=4331"
+        }
     },
 
 
@@ -13509,7 +13611,9 @@
         "accent": "",        
         "level": "CL04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=931"
+        }
     },
     {
         "id": "CL04_7_11144546",
@@ -13523,7 +13627,9 @@
         "accent": "",        
         "level": "CL04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=971"
+        }
     },
 
 
@@ -14062,7 +14168,9 @@
         "accent": "black",
         "level": "OR01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3280"
+        }
     },
 
 
@@ -14563,7 +14671,9 @@
         "accent": "",
         "level": "OR02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3315"
+        }
     },
     {
         "id": "OR02_8_12142551",
@@ -14577,7 +14687,9 @@
         "accent": "",
         "level": "OR02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3350"
+        }
     },
     {
         "id": "OR02_9_12142551",
@@ -14591,7 +14703,9 @@
         "accent": "pink",
         "level": "OR02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3378"
+        }
     },
 
 
@@ -14929,7 +15043,9 @@
         "accent": "white",
         "level": "OR03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3403"
+        }
     },
 
 
@@ -15484,7 +15600,9 @@
         "accent": "black",
         "level": "OR04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3461"
+        }
     },
 
 
@@ -15812,7 +15930,9 @@
         "accent": "",
         "level": "C02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=731"
+        }
     },
 
 
@@ -16227,7 +16347,9 @@
         "accent": "",
         "level": "C04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=754"
+        }
     },
     {
         "id": "C04_7_07213337",
@@ -16241,7 +16363,9 @@
         "accent": "",
         "level": "C04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {   
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=817"
+        }
     },
     {
         "id": "C04_8_07213337",
@@ -16255,7 +16379,9 @@
         "accent": "",
         "level": "C04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=785"
+        }
     },
     {
         "id": "C04_9_07213337",
@@ -16269,7 +16395,9 @@
         "accent": "white",
         "level": "C04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=889"
+        }
     },
 
 
@@ -16545,7 +16673,9 @@
         "accent": "",
         "level": "C06",
         "unlock": "snowflakes",
-        "urls": {}
+"urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=7"
+        }
     },
 
 
@@ -17035,7 +17165,9 @@
         "accent": "",
         "level": "I02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2980"
+        }
     },
     {
         "id": "I02_8_07222813",
@@ -17049,7 +17181,9 @@
         "accent": "",
         "level": "I02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3035"
+        }
     },
 
 
@@ -17331,7 +17465,9 @@
         "accent": "black",
         "level": "I03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3080"
+        }
     },
     {
         "id": "I03_11_08211114",
@@ -17345,7 +17481,9 @@
         "accent": "",
         "level": "I03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3125"
+        }
     },
 
 
@@ -17763,7 +17901,9 @@
         "accent": "",
         "level": "I04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3190"
+        }
     },
 
 
@@ -18240,7 +18380,9 @@
         "accent": "black",
         "level": "I07",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3259"
+        }
     },
 
 
@@ -19851,7 +19993,9 @@
         "accent": "",
         "level": "XG02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=4142"
+        }
     },
 
 
@@ -20017,7 +20161,9 @@
         "accent": "",
         "level": "XG03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=4172"
+        }
     },
 
 
@@ -20316,7 +20462,9 @@
         "accent": "",
         "level": "XG04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=4221"
+        }
     },
 
 
@@ -20732,7 +20880,9 @@
         "accent": "",
         "level": "FL01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2113"
+        }
     },
 
 
@@ -21122,7 +21272,9 @@
         "accent": "",
         "level": "FL02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2135"
+        }
     },
     {
         "id": "FL02_8_14165600",
@@ -21136,7 +21288,9 @@
         "accent": "black",
         "level": "FL02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2153"
+        }
     },
     {
         "id": "FL02_9_14165600",
@@ -21150,7 +21304,9 @@
         "accent": "red",
         "level": "FL02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2178"
+        }
     },
 
 
@@ -21409,7 +21565,9 @@
         "accent": "",
         "level": "FL03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2217"
+        }
     },
 
 
@@ -21720,7 +21878,9 @@
         "accent": "",
         "level": "FL04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2239"
+        }
     },
 
 
@@ -21935,7 +22095,9 @@
         "accent": "",
         "level": "B01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=330"
+        }
     },
 
 
@@ -22517,7 +22679,9 @@
         "accent": "",
         "level": "B03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=390"
+        }
     },
     {
         "id": "B03_8_05134850",
@@ -22531,7 +22695,9 @@
         "accent": "",
         "level": "B03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=420"
+        }
     },
     {
         "id": "B03_9_05134850",
@@ -22545,7 +22711,9 @@
         "accent": "brown",
         "level": "B03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=454"
+        }
     },
 
 
@@ -22657,7 +22825,9 @@
         "accent": "white",
         "level": "B04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=532"
+        }
     },
 
 
@@ -22801,7 +22971,9 @@
         "accent": "",
         "level": "B05",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=569"
+        }
     },
 
 
@@ -22961,7 +23133,9 @@
         "accent": "",
         "level": "B06",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=614"
+        }
     },
     {
         "id": "B06_8_09214706",
@@ -22975,7 +23149,9 @@
         "accent": "",
         "level": "B06",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=636"
+        }
     },    
     {
         "id": "B06_9_09214706",
@@ -22989,7 +23165,9 @@
         "accent": "",
         "level": "B06",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=683"
+        }
     },
 
 
@@ -23305,7 +23483,9 @@
         "accent": "brown",
         "level": "H01",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2757"
+        }
     },
     
 
@@ -23565,7 +23745,9 @@
         "accent": "",
         "level": "H02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2799"
+        }
     },
 
 
@@ -23791,7 +23973,9 @@
         "accent": "",
         "level": "H03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2906"
+        }
     },
 
 
@@ -23887,7 +24071,9 @@
         "accent": "",
         "level": "H04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=2959"
+        }
     },
 
 
@@ -24422,7 +24608,9 @@
         "accent": "black",
         "level": "X02",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3515"
+        }
     },
 
 
@@ -24566,7 +24754,9 @@
         "accent": "black",
         "level": "X03",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3604"
+        }
     },
 
 
@@ -24911,7 +25101,9 @@
         "accent": "",
         "level": "X04",
         "unlock": "snowflakes",
-        "urls": {}
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3786"
+        }
     },
 
 
@@ -25235,7 +25427,10 @@
         "secondary": "white",
         "accent": "",
         "level": "X05",
-        "unlock": "snowflakes"
+        "unlock": "snowflakes",
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3856"
+        }
     },
     {
         "id": "X05_12_15163744",
@@ -25248,7 +25443,10 @@
         "secondary": "black",
         "accent": "",
         "level": "X05",
-        "unlock": "snowflakes"
+        "unlock": "snowflakes",
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3815"
+        }
     },
 
 
@@ -25608,7 +25806,10 @@
         "secondary": "red",
         "accent": "orange",
         "level": "X06",
-        "unlock": "snowflakes"
+        "unlock": "snowflakes",
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3988"
+        }
     },
     {
         "id": "X06_7_09144923",
@@ -25621,7 +25822,10 @@
         "secondary": "red",
         "accent": "black",
         "level": "X06",
-        "unlock": "snowflakes"
+        "unlock": "snowflakes",
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=3904"
+        }
     },
     {
         "id": "X06_8_09144923",
@@ -25634,7 +25838,10 @@
         "secondary": "black",
         "accent": "",
         "level": "X06",
-        "unlock": "snowflakes"
+        "unlock": "snowflakes",
+        "urls": {
+            "snowflakesYT": "https://youtu.be/Ub_npG9gv5A?t=4059"
+        }
     },
 
 
